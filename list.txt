@@ -1,1 +1,5 @@
-dua_2_128.bmp
+test1_white_black.bmp
+test2_beige_maroon.bmp
+test3_black_gold.bmp
+test4_green_white_big.bmp
+test5_navy_gold_big.bmp
